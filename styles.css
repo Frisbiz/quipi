@@ -91,14 +91,12 @@ a:hover {
 }
 
 .brand-mark {
-  display: inline-grid;
+  display: block;
   width: 36px;
   height: 36px;
-  place-items: center;
-  border-radius: 10px;
-  background: var(--accent);
-  color: white;
-  box-shadow: 0 10px 26px rgba(111, 63, 245, 0.24);
+  border-radius: 9px;
+  object-fit: cover;
+  box-shadow: 0 10px 26px rgba(111, 63, 245, 0.22);
 }
 
 .hero {
@@ -112,6 +110,16 @@ a:hover {
 
 .hero-copy {
   padding: 24px 0;
+}
+
+.hero-icon {
+  display: block;
+  width: 88px;
+  height: 88px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 18px 38px rgba(82, 37, 207, 0.22);
 }
 
 .eyebrow {
